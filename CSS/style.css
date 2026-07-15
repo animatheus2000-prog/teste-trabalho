@@ -1,0 +1,557 @@
+body{
+    background-color: #96754f;
+}
+
+.pag-inicial{
+    background-image: url(../Imagem/Background.jpg);
+    background-size: cover;
+    height: 400px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+@media (max-width:4096px)
+{
+    .pag-inicial img{
+        width: 40%;
+        margin-top: 10px;
+        margin-left: 20px;
+    }
+
+    .logo{
+        padding: 5px;
+        background-color:#947d62;
+        border: none;
+        border-radius: 60px;
+    }
+    li{
+        color: black;
+        font-size: 15px;
+        display: inline-block;
+        background-color: #947d62;
+        border: none;
+        border-radius: 5px;
+        padding: 2px;
+        margin-top: 40px;
+        font-weight: 700;
+    }
+
+    li:hover{
+        background-color: #c0ac92;
+        font-size: 20px;
+        font-weight: 800;
+    }
+
+    .d3-pag-inicial button{
+        height: 40px;
+        background-color: #947d62;
+        border: none;
+        border-radius: 30px;
+        font-weight: 700;
+    }
+
+    .d3-pag-inicial button:hover{
+        background-color: #c0ac92;
+        font-weight: 800;
+    }
+
+    .pag-inicials2{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 50px;
+        background-color: #96754f;
+    }
+    .d2-pag-inicials2 img{
+        width: 300px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-inicials2 h3{
+        font-size: 15px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, Geneva, Tahoma, sans-serif, Cochin, Georgia, Times, 'Times New Roman';
+        margin-bottom: 30px;
+    }
+
+    .pag-inicials2{
+        padding-bottom: 30px;
+    }
+    .pag-inicials2 h1{
+        font-size: 30px;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-bottom: 40px;
+    }
+
+    .pag-inicials2 button{
+        font-size: 15px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        background-color: #c0ac92;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .pag-inicials2 h2{
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .pag-inicials3{
+        background-color: #cea471;
+        background-size: cover;
+        height: 300px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+
+    .pag-inicials3 h1{
+        font-size: 50px;
+        margin-top: 100px;
+        margin-bottom: 20px;
+    }
+
+    .pag-inicials3 h2{
+        font-size: 20px;
+        margin-left: 80px;
+        margin-top: 150px;
+    }
+
+    .pag-inicials3 button{
+        font-size: 15px;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .pag-inicials3 button{
+        cursor: pointer;
+    }
+
+    .pag-inicials3 a{
+        color: rgb(139, 6, 6);
+        font-weight: 600;
+        
+    }
+
+    .pag-inicials4{
+        padding: 50px;
+    }
+
+    .pag-inicials4 h1{
+        font-size: 25px;
+        font-weight: 800;
+    }
+    .pag-inicials5 div{
+        border: none;
+        border-radius: 20px;
+    }
+    .pag-inicials5 div h1{
+        background-color: #96754fb4;
+        border: none;
+        border-radius: 5px;
+        margin-left: 30%;
+        margin-top: 60px;
+        font-size: 30px;
+        
+    }
+
+    .img1{
+        background-image: url(../Imagem/Sumerios.webp);
+        background-size: cover;
+        height: 350px;
+    }
+
+    .img2{
+        background-image: url(../Imagem/deuses-astecas.webp);
+        background-size: cover;
+        height: 350px;
+    }
+
+    .img3{
+        background-image: url(../Imagem/Teste.jpg);
+        background-size: cover;
+        height: 350px;
+    }
+
+    .img4{
+        background-image: url(../Imagem/Backgroud\ \(Egito\).webp);
+        background-size: cover;
+        height: 350px;
+    }
+
+    .pag-inicials6{
+        padding: 60px;
+    }
+
+    .pag-inicials6 h1{
+        font-size: 25px;
+        font-weight: 800;
+        margin-bottom: 40px;
+    }
+
+    .pag-inicials6 h2{
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .pag-inicials6 h2:hover{
+        font-size: 20px;
+    }
+
+    .pag-inicials7{
+        padding-left: 300px;
+        border: none;
+        border-radius: 20px;
+        background-color: #cea471;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .pag-inicials7 img{
+        height: 300px;
+        border: 4px solid #634b2f;
+        border-radius: 30px;
+    }
+
+    .pag-inicials7 .img2-pag-inicials7{
+        margin-left: 5px;
+    }
+
+    .pag-inicials7 h1{
+        font-size: 33px;
+        margin-bottom: 20px;
+        font-weight: 800;
+    }
+
+    .pag-inicials7 h2{
+        margin-bottom: 15px;
+        font-weight: 800;
+        color: #634b2f;
+    }
+
+    .pag-inicials8{
+        padding-left: 220px;
+        padding-top: 40px;
+    }
+
+    .pag-inicials8 h1{
+        font-size: 25px;
+        font-weight: 800;
+        color: #000000;
+    }
+
+    .pag-inicials8 h2{
+        margin-bottom: 15px;
+        font-weight: 800;
+        color: #49331a;
+    }
+
+    .pag-inicials8 p{
+        text-align: justify;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .pag-inicials8 button{
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .pag-inicials8 img{
+        width: 100%;
+    }
+
+    .d1-pag-inicials8{
+        border: none;
+        border-radius: 20px;
+        background-color: #cea471;
+        padding: 40px;
+    }
+
+    .d2-pag-inicials8{
+        margin-left: 40px;
+        padding-top: 80px;
+    }
+
+    .pag-inicials9{
+        padding-left: 50px;
+        padding-right: 50px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        background-color: #cea471;
+        margin-top: 70px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-inicials9 h1{
+        font-size: 30px;
+        font-weight: 700;
+        text-align: end;
+        margin-bottom: 25px;
+    }
+
+    .pag-inicials9 img{
+        height: 300px;
+        margin-left: 5px;
+        border: none;
+        border-radius: 30px;
+    }
+}
+
+@media (max-width:431px)
+{
+    .pag-inicial{
+    background-image: url(../Imagem/Background.jpg);
+    background-size: cover;
+    
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    }
+
+    .pag-inicial li{
+        display: block;
+        margin-top: 0;
+        
+    }
+
+    .pag-inicial li:hover{
+        background-color: #c0ac92;
+    }
+
+    
+    .pag-inicial .pag-i{
+        
+    }
+    .d2-pag-inicial{
+        text-align: center;
+        height: 160px;
+    }
+
+    .pag-inicial .logo{
+        width: 40%;
+        padding: 5px;
+        background-color:#947d62;
+        border: none;
+        border-radius: 60px;
+        margin-bottom: 0px;
+    }
+
+    .pag-inicial .menu{
+        width: 30%;
+        height: 50px;
+        background-color:#947d62;
+        border: none;
+        border-radius: 60px;
+    }
+
+    a{
+        color: black;
+        text-decoration: none;
+    }
+
+    .d2-pag-inicial li{
+        background-color: #d0c1af;
+        color: black;
+        cursor: pointer;
+        margin-top: 2px;
+    }
+
+    .d2-pag-inicial li:hover{
+        background-color: #947d62;
+        color: black;
+        
+    }
+
+    .d3-pag-inicial button{
+        width: 100%;
+        background-color: #947d62;
+        border: none;
+        border-radius: 30px;
+        margin-top: 0px;
+    }
+
+    .d3-pag-inicial button:hover{
+        width: 100%;
+        background-color: #d0c1af;
+        border: none;
+        border-radius: 30px;
+    }
+
+
+    .pag-inicials2 img{
+        width: 45%;
+        height: 100px;
+    }
+
+    .pag-inicials2 h2{
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .pag-inicials2 button:hover{
+        cursor: pointer;
+    }
+
+    .pag-inicials3{
+        height: 500px;
+    }
+
+    .pag-inicials3 h1{
+        font-size: 30px;
+        font-weight: 800;
+        margin-top: 100px;
+    }
+
+    .pag-inicials3 h2{
+        font-size: 20px;
+        margin-left: 50px;
+        margin-top: 0;
+        text-align: left;
+    }
+
+    .pag-inicials3 button{
+        font-size: 15px;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .pag-inicials5 div h1{
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+        margin-left: 25%;
+        margin-top: 60px;
+        font-size: 30px
+    }
+
+    .img1{
+        background-image: url(../Imagem/Sumerios.webp);
+        background-size: cover;
+        height: 150px;
+        width: 50%;
+    }
+
+    .img2{
+        background-image: url(../Imagem/deuses-astecas.webp);
+        background-size: cover;
+        height: 150px;
+        width: 50%;
+    }
+
+    .img3{
+        background-image: url(../Imagem/Teste.jpg);
+        background-size: cover;
+        height: 150px;
+        width: 50%;
+    }
+
+    .img4{
+        background-image: url(../Imagem/Backgroud\ \(Egito\).webp);
+        background-size: cover;
+        height: 150px;
+        width: 50%;
+    }
+
+    .t3{
+        margin-top: 20px;
+    }
+
+    .t4{
+        margin-top: 20px;
+    }
+
+    .pag-inicials7{
+        padding-left: 25px;
+        padding-right: 25px;
+        border: none;
+        border-radius: 20px;
+        background-color: #cea471;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .pag-inicials7 img{
+        height: 150px;
+        border: 4px solid #634b2f;
+        border-radius: 30px;
+    }
+
+    .pag-inicials7 .img2-pag-inicials7{
+        margin-left: 5px;
+    }
+
+    .pag-inicials7 h1{
+        font-size: 33px;
+        margin-bottom: 20px;
+        font-weight: 800;
+    }
+
+    .pag-inicials7 h2{
+        margin-bottom: 15px;
+        font-weight: 800;
+        color: #634b2f;
+    }
+
+    .pag-inicials8{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 40px;
+    }
+
+    .pag-inicials8 h1{
+        font-size: 25px;
+        font-weight: 800;
+        color: #000000;
+    }
+
+    .pag-inicials8 h2{
+        margin-bottom: 15px;
+        font-weight: 800;
+        color: #49331a;
+    }
+
+    .pag-inicials8 p{
+        text-align: justify;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .pag-inicials8 button{
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .d2-pag-inicials8{
+
+    }
+
+    .d1-pag-inicials8{
+        border: none;
+        border-radius: 20px;
+        background-color: #cea471;
+        padding: 40px;
+    }
+
+    .d2-pag-inicials8{
+        margin-left: 40px;
+        padding-top: 80px;
+    }
+
+}
