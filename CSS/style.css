@@ -48,6 +48,7 @@ body{
         border: none;
         border-radius: 30px;
         font-weight: 700;
+        margin-top: 30px;
     }
 
     .d3-pag-inicial button:hover{
@@ -84,6 +85,9 @@ body{
         margin-bottom: 40px;
     }
 
+    .pag-inicials2 p{
+        font-size: 21px;
+    }
     .pag-inicials2 button{
         font-size: 15px;
         margin-top: 20px;
@@ -144,7 +148,7 @@ body{
     }
 
     .pag-inicials4 h1{
-        font-size: 25px;
+        font-size: 35px;
         font-weight: 800;
     }
     .pag-inicials5 div{
@@ -194,13 +198,13 @@ body{
     }
 
     .pag-inicials6 h1{
-        font-size: 25px;
+        font-size: 35px;
         font-weight: 800;
         margin-bottom: 40px;
     }
 
     .pag-inicials6 h2{
-        font-size: 15px;
+        font-size: 25px;
         font-weight: 600;
     }
 
@@ -365,7 +369,7 @@ body{
         margin-top: 10px;
         margin-bottom: 10px;
         background-color: #cea471;
-        padding: 5px;
+        padding: 10px;
         border: 2px solid #49331a;
         border-radius: 10px;
     }
