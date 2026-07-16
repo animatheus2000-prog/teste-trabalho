@@ -66,6 +66,7 @@ body{
         height: 150px;
         border: none;
         border-radius: 20px;
+        margin-left: 20px;
     }
 
     .pag-inicials2 h3{
@@ -157,7 +158,11 @@ body{
         margin-left: 30%;
         margin-top: 60px;
         font-size: 30px;
-        
+    }
+
+    .pag-inicials5 div:hover{
+        scale: 1.1;
+        transition: 1500ms;
     }
 
     .img1{
@@ -216,6 +221,12 @@ body{
         height: 300px;
         border: 4px solid #634b2f;
         border-radius: 30px;
+        
+    }
+
+    .pag-inicials7 img:hover{
+        scale: 1.1;
+        transition: 1500ms;
     }
 
     .pag-inicials7 .img2-pag-inicials7{
@@ -306,6 +317,125 @@ body{
         border: none;
         border-radius: 30px;
     }
+
+    .pag-inicials9 img:hover{
+        scale: 1.1;
+        transition: 1500ms;
+    }
+
+    .pag-inicials10{
+        padding-left: 250px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .pag-inicials10 div{
+        margin-left: 20px;
+        padding: 10px;
+        background-color: #cea471;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-inicials10 h1{
+        margin-bottom: 10px;
+        font-size: 20px;
+        font-weight: 800;
+    }
+
+    .pag-inicials11{
+        background-image: url(../Imagem/fundo3.jpg);
+        background-size: cover;
+        padding-left: 30%;
+        padding-right: 30%;
+        padding-top: 90px;
+        padding-bottom: 90px;
+        margin-bottom: 30px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-inicials11 h1{
+        font-size: 30px;
+        font-weight: 800;
+    }
+
+    .textbox{
+        width: 70%;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        background-color: #cea471;
+        padding: 5px;
+        border: 2px solid #49331a;
+        border-radius: 10px;
+    }
+
+    .textbox:hover{
+        border: 2px solid #49331a;
+        border-radius: 10px;
+    }
+
+    .textbox::placeholder{
+        color: #634b2f;
+    }
+
+    .btn{
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+        margin-top: 40px;
+    }
+
+    .btn:hover{
+        cursor: pointer;
+    }
+
+    
+    .pag-inicials12{
+        padding-left: 250px;
+        padding-right: 250px;
+        padding-top: 50px;
+        padding-bottom: 20px;
+        background-color: #cea471;
+        border: none;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+
+    .pag-inicials12 h2{
+        font-weight: 700;
+    }
+
+    .pag-inicials12 div{
+        margin-bottom: 20px;
+    }
+
+    .d1-pag-inicials12{
+        border-bottom: 2px solid #49331a;
+        padding-left: 50px;
+    }
+
+    .d2-pag-inicials12{
+        border-bottom: 2px solid #49331a;
+        padding-bottom: 20px;
+    }
+
+    .d2-pag-inicials12 img{
+        width: 20px;
+        margin-top: 10px;
+    }
+
+    .d3-pag-inicials12{
+        padding-left: 50px;
+    }
+
+    .d5-pag-inicials12 img{
+        width: 40px;
+        margin-top: 10px;
+    }
 }
 
 @media (max-width:431px)
@@ -389,7 +519,7 @@ body{
 
 
     .pag-inicials2 img{
-        width: 45%;
+        width: 43%;
         height: 100px;
     }
 
@@ -435,6 +565,11 @@ body{
         margin-left: 25%;
         margin-top: 60px;
         font-size: 30px
+    }
+
+    .pag-inicials5 div:hover{
+        scale: 1.1;
+        transition: 1500ms;
     }
 
     .img1{
@@ -487,6 +622,11 @@ body{
         height: 150px;
         border: 4px solid #634b2f;
         border-radius: 30px;
+    }
+
+    .pag-inicials7 img:hover{
+        scale: 1.1;
+        transition: 1500ms;
     }
 
     .pag-inicials7 .img2-pag-inicials7{
@@ -554,4 +694,146 @@ body{
         padding-top: 80px;
     }
 
+    .pag-inicials9{
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        background-color: #cea471;
+        margin-top: 70px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-inicials9 h1{
+        font-size: 30px;
+        font-weight: 700;
+        text-align: end;
+        margin-bottom: 25px;
+    }
+
+    .pag-inicials9 img{
+        height: 300px;
+        margin-left: 5px;
+        border: none;
+        border-radius: 30px;
+    }
+
+    .pag-inicials9 img:hover{
+        scale: 1.1;
+        transition: 1500ms;
+    }
+
+    .pag-inicials10{
+        padding-left: 10px;
+        padding-right: 20px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .pag-inicials10 div{
+        padding: 10px;
+        background-color: #cea471;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-inicials10 h1{
+        margin-bottom: 10px;
+        font-size: 20px;
+        font-weight: 800;
+    }
+
+    .pag-inicials11{
+        background-image: url(../Imagem/fundo3.jpg);
+        background-size: cover;
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .pag-inicials11 h1{
+        font-size: 27px;
+        font-weight: 800;
+    }
+
+    .textbox{
+        width: 70%;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        background-color: #cea471;
+        padding: 5px;
+        border: 2px solid #49331a;
+        border-radius: 10px;
+    }
+
+    .textbox:hover{
+        border: 2px solid #49331a;
+        border-radius: 10px;
+    }
+
+    .textbox::placeholder{
+        color: #634b2f;
+    }
+
+    .btn{
+        width: 70%;
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+        margin-top: 40px;
+    }
+
+    .btn:hover{
+        cursor: pointer;
+    }
+
+    .pag-inicials12{
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 50px;
+        padding-bottom: 20px;
+        background-color: #cea471;
+        border: none;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+
+    .pag-inicials12 h2{
+        font-weight: 700;
+    }
+
+    .pag-inicials12 div{
+        margin-bottom: 20px;
+    }
+
+    .d1-pag-inicials12{
+        border-top: 2px solid #49331a;
+        border-bottom: none;
+        padding-left: 20px;
+        padding-top: 10px;
+    }
+
+    .d2-pag-inicials12{
+        border-bottom: 2px solid #49331a;
+        padding-bottom: 20px;
+    }
+
+    .d2-pag-inicials12 img{
+        width: 20px;
+        margin-top: 10px;
+    }
+
+    .d3-pag-inicials12{
+        padding-left: 0;
+    }
+
+    .d5-pag-inicials12 img{
+        width: 40px;
+        margin-top: 10px;
+    }
 }

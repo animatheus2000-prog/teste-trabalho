@@ -244,6 +244,18 @@
     text-align: center;
 }
 
+.esquerda{
+    text-align: left;
+}
+
+.direita{
+    text-align: right;
+}
+
+.justifica{
+    text-align: justify;
+}
+
 a{
     text-decoration: none;
     color: black;
