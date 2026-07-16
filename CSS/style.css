@@ -745,8 +745,8 @@ body{
     }
 
     .pag-inicials11{
-        background-image: url(../Imagem/fundo3.jpg);
-        background-size: cover;
+        background-image: none;
+        background-color: #cea471;
         padding-left: 0;
         padding-right: 0;
         padding-top: 90px;
@@ -762,7 +762,7 @@ body{
         width: 70%;
         margin-top: 10px;
         margin-bottom: 10px;
-        background-color: #cea471;
+        background-color: #b3854d;
         padding: 5px;
         border: 2px solid #49331a;
         border-radius: 10px;
