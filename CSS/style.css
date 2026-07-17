@@ -446,27 +446,27 @@ body{
         margin-top: 10px;
     }
 
-    .pag-grecias2{
+    .pag-infos2{
         padding-left: 250px;
         padding-right: 250px;
         margin-bottom: 80px;
     }
 
-    .pag-grecias2 h1{
+    .pag-infos2 h1{
         font-size: 60px;
         font-weight: 800;
         margin-top: 20px;
         margin-bottom: 50px;
     }
 
-    .pag-grecias2 img{
+    .pag-infos2 img{
         margin-top: 70px;
         margin-left: 40px;
         border: none;
         border-radius: 20px;
     }
 
-    .pag-grecias3{
+    .pag-infos3{
         padding-left: 250px;
         padding-right: 250px;
         margin-bottom: 80px;
@@ -476,29 +476,35 @@ body{
         margin-top: 40px;
     }
 
-    .pag-grecias4{
+    .pag-infos4{
         padding-left: 250px;
         padding-right: 250px;
     }
 
-    .txt-grecia{
+    .d2-pag-info4-egito img{
+        width: 400px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .txt-info{
         background-color: #cea471;
-        padding: 20px;
+        padding: 10px;
         border: none;
         border-radius: 20px;
     } 
 
-    .txt-grecia h2{
+    .txt-info h2{
         font-size: 25px;
         font-weight: 700;
         margin-bottom: 10px;
     }
-    .txt-grecia p{
+    .txt-info p{
         text-align: justify;
         margin-bottom: 20px;
     }
 
-    .btn-grecia{
+    .btn-info{
         font-size: 20px;
         background-color: #96754f;
         padding: 12px;
@@ -506,7 +512,138 @@ body{
         border-radius: 20px;
     }
 
-    .btn-grecia:hover{
+    .btn-info:hover{
+        cursor: pointer;
+    }
+
+
+    .pag-astecas2{
+        padding-left: 250px;
+        padding-right: 250px;
+        margin-bottom: 80px;
+    }
+
+    .pag-astecas2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-astecas2 img{
+        margin-top: 70px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+        height: 300px;
+    }
+
+    .pag-astecas3{
+        padding-left: 250px;
+        padding-right: 250px;
+        margin-bottom: 80px;
+    }
+
+    .pag-astecas3 img{
+        margin-top: 40px;
+    }
+
+    .pag-astecas4{
+        padding-left: 250px;
+        padding-right: 250px;
+        padding-bottom: 80px;
+    }
+
+    .pag-astecas4 img{
+        margin-top: 40px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-astecas5{
+        padding-left: 250px;
+        padding-right: 250px;
+        margin-bottom: 80px;
+    }
+
+    .pag-astecas5 img{
+        margin-top: 70px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+        height: 300px;
+    }
+
+    .pag-astecas6{
+        padding-left: 250px;
+        padding-right: 250px;
+        margin-bottom: 80px;
+    }
+
+    .pag-astecas6 img{
+        margin-top: 40px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-astecas7{
+        padding-left: 250px;
+        padding-right: 250px;
+        padding-bottom: 80px;
+    }
+
+    .pag-astecas7 img{
+        margin-top: 10px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+        height: 500px;
+    }
+
+    .pag-astecas8{
+        padding-left: 250px;
+        padding-right: 250px;
+        padding-bottom: 80px;
+    }
+
+    .pag-astecas8 img{
+        margin-top: 10px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+        height: 400px;
+    }
+
+    .txt-astecas{
+        background-color: #cea471;
+        padding: 30px;
+        border: none;
+        border-radius: 20px;
+    } 
+
+    .txt-astecas h2{
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+    .txt-astecas p{
+        font-size: 20px;
+        text-align: justify;
+        margin-bottom: 40px;
+
+    }
+
+    .btn-astecas{
+        font-size: 20px;
+        background-color: #96754f;
+        padding: 12px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .btn-astecas:hover{
         cursor: pointer;
     }
 }
@@ -914,58 +1051,67 @@ body{
         margin-top: 10px;
     }
 
-    .pag-grecias2{
+    .pag-infos2{
        padding-left: 0;
        padding-right: 0;
     }
 
-    .pag-grecias2 h1{
+    .pag-infos2 h1{
         font-size: 60px;
         font-weight: 800;
         margin-top: 20px;
         margin-bottom: 50px;
     }
 
-    .pag-grecias2 img{
+    .pag-infos2 img{
         margin-top: 70px;
         margin-left: 5px;
         border: none;
         border-radius: 20px;
     }
 
-    .pag-grecias3{
+    .pag-infos3{
         padding-left: 0;
         padding-right: 0;
     }
 
-    .pag-grecias3 img{
+    .pag-infos3 img{
         margin-top: 40px;
         margin-left: 30px;
     }
 
-    .pag-grecias4{
+    .pag-infos4{
         padding-left: 0;
         padding-right: 0;
     }
 
-    .txt-grecia{
+    .d2-pag-info4-egito img{
+        width: 300px;
+        border: none;
+        border-radius: 20px;
+        margin-top: 40px;
+        margin-left: 30px;
+    }
+
+
+    .txt-info{
         background-color: #cea471;
         padding: 20px;
         border: none;
         border-radius: 20px;
     } 
 
-    .txt-grecia h2{
+    .txt-info h2{
         font-size: 25px;
         font-weight: 700;
         margin-bottom: 10px;
     }
-    .txt-grecia p{
+    .txt-info p{
         text-align: justify;
         margin-bottom: 20px;
     }
 
-    .btn-grecia{
+    .btn-info{
         font-size: 20px;
         background-color: #96754f;
         padding: 12px;
@@ -973,7 +1119,124 @@ body{
         border-radius: 20px;
     }
 
-    .btn-grecia:hover{
+    .btn-info:hover{
+        cursor: pointer;
+    }
+
+    .pag-astecas2{
+       padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-astecas2 img{
+        margin-top: 40px;
+        margin-left: 10px;
+        border: none;
+        border-radius: 20px;
+        height: 200px;
+    }
+
+    .pag-astecas3{
+        padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas3 img{
+        margin-top: 40px;
+        margin-left: 5px;
+    }
+
+    .pag-astecas4{
+        padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas4 img{
+        margin-top: 40px;
+        margin-left: 5px;
+    }
+
+    .pag-astecas5{
+        padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas5 img{
+        margin-top: 40px;
+        margin-left: 5px;
+        height: 200px;
+
+    }
+
+    .pag-astecas6{
+        padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas6 img{
+        margin-top: 40px;
+        margin-left: 5px;
+    }
+
+    .pag-astecas7{
+       padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas7 img{
+        margin-top: 40px;
+        margin-left: 5px;
+        height: 300px;
+    }
+
+    .pag-astecas8{
+       padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-astecas8 img{
+        margin-top: 40px;
+        margin-left: 5px;
+        border: none;
+        border-radius: 20px;
+        height: 200px;
+    }
+
+    .txt-astecas{
+        background-color: #cea471;
+        padding: 30px;
+        border: none;
+        border-radius: 20px;
+    } 
+
+    .txt-astecas h2{
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+    .txt-astecas p{
+        font-size: 20px;
+        text-align: justify;
+        margin-bottom: 40px;
+
+    }
+
+    .btn-astecas{
+        font-size: 20px;
+        background-color: #96754f;
+        padding: 12px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .btn-astecas:hover{
         cursor: pointer;
     }
 }
