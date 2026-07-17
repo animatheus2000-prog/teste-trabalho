@@ -267,6 +267,7 @@ body{
     }
 
     .pag-inicials8 p{
+        font-size: 23px;
         text-align: justify;
         margin-top: 20px;
         margin-bottom: 20px;
@@ -348,7 +349,7 @@ body{
     }
 
     .pag-inicials11{
-        background-image: url(../Imagem/fundo3.jpg);
+        background-image: url(../Imagem/Background.jpg);
         background-size: cover;
         padding-left: 30%;
         padding-right: 30%;
@@ -362,6 +363,10 @@ body{
     .pag-inicials11 h1{
         font-size: 30px;
         font-weight: 800;
+        background-color: #cea471;
+        padding: 10px;
+        border: 2px solid #49331a;
+        border-radius: 10px;
     }
 
     .textbox{
@@ -440,6 +445,70 @@ body{
         width: 40px;
         margin-top: 10px;
     }
+
+    .pag-grecias2{
+        padding-left: 250px;
+        padding-right: 250px;
+        margin-bottom: 80px;
+    }
+
+    .pag-grecias2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-grecias2 img{
+        margin-top: 70px;
+        margin-left: 40px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-grecias3{
+        padding-left: 250px;
+        padding-right: 250px;
+        margin-bottom: 80px;
+    }
+
+    .pag-grecias3 img{
+        margin-top: 40px;
+    }
+
+    .pag-grecias4{
+        padding-left: 250px;
+        padding-right: 250px;
+    }
+
+    .txt-grecia{
+        background-color: #cea471;
+        padding: 20px;
+        border: none;
+        border-radius: 20px;
+    } 
+
+    .txt-grecia h2{
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+    .txt-grecia p{
+        text-align: justify;
+        margin-bottom: 20px;
+    }
+
+    .btn-grecia{
+        font-size: 20px;
+        background-color: #96754f;
+        padding: 12px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .btn-grecia:hover{
+        cursor: pointer;
+    }
 }
 
 @media (max-width:431px)
@@ -471,6 +540,9 @@ body{
         height: 160px;
     }
 
+    .pag-inicials2 p{
+        
+    }
     .pag-inicial .logo{
         width: 40%;
         padding: 5px;
@@ -758,8 +830,9 @@ body{
     }
 
     .pag-inicials11 h1{
-        font-size: 27px;
+        font-size: 25px;
         font-weight: 800;
+        border: none;
     }
 
     .textbox{
@@ -839,5 +912,68 @@ body{
     .d5-pag-inicials12 img{
         width: 40px;
         margin-top: 10px;
+    }
+
+    .pag-grecias2{
+       padding-left: 0;
+       padding-right: 0;
+    }
+
+    .pag-grecias2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-grecias2 img{
+        margin-top: 70px;
+        margin-left: 5px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .pag-grecias3{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .pag-grecias3 img{
+        margin-top: 40px;
+        margin-left: 30px;
+    }
+
+    .pag-grecias4{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .txt-grecia{
+        background-color: #cea471;
+        padding: 20px;
+        border: none;
+        border-radius: 20px;
+    } 
+
+    .txt-grecia h2{
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+    .txt-grecia p{
+        text-align: justify;
+        margin-bottom: 20px;
+    }
+
+    .btn-grecia{
+        font-size: 20px;
+        background-color: #96754f;
+        padding: 12px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .btn-grecia:hover{
+        cursor: pointer;
     }
 }
