@@ -209,7 +209,7 @@ body{
     }
 
     .pag-inicials6 h2:hover{
-        font-size: 20px;
+        font-size: 30px;
     }
 
     .pag-inicials7{
@@ -646,6 +646,210 @@ body{
     .btn-astecas:hover{
         cursor: pointer;
     }
+
+    .pag-fotoss2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+    .pag-fotoss2 img{
+        width: 300px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+        margin-bottom: 80px;
+    }
+
+    .pag-fotoss3 img{
+        width: 300px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+        margin-bottom: 80px;
+    }
+
+    .pag-fotoss4 img{
+        width: 300px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+    }
+
+    .d1-pag-localizacaos2{
+        margin-left: 300px;
+    }
+
+    .pag-localizacaos2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-localizacaos2 h2{
+        font-size: 40px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .mapa{
+        height: 250px;
+    }
+
+    .pag-contato2 div{
+        border: none;
+        border-radius: 20px;
+    }
+
+    .d1-pag-contato2{
+        background-color: #cea471;
+        padding: 40px;
+        margin-left: 180px;
+        margin-bottom: 80px;
+    }
+
+    .d2-pag-contato2{
+        background-color: #cea471;
+        margin-left: 40px;
+        height:200px;
+        padding: 40px;
+
+    }
+
+    .pag-contato2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-contato2 h2{
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .pag-contato2 img{
+        width: 20px;
+    }
+
+    .textbox-pag-contato2{
+        width: 100%;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        background-color: #cea471;
+        padding: 10px;
+        border: 2px solid #49331a;
+        border-radius: 10px;
+    }
+
+    .textbox-pag-contato2::placeholder{
+        color: #634b2f;
+    }
+
+    .textbox2{
+        width: 100%;
+        height: 150px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        background-color: #cea471;
+        padding: 10px;
+        border: 2px solid #49331a;
+        border-radius: 10px;
+    }
+
+    .textbox2::placeholder{
+        color: #634b2f;
+    }
+    .btn-pag-contato2{
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+        margin-top: 40px;
+    }
+
+    .pag-blog2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .blog{
+        background-color: #cea471;
+        margin-left: 20px;
+        margin-bottom: 80px;
+        border: none;
+        border-radius: 20px;
+        padding: 30px;
+    }
+
+    .blog img{
+        width: 200px;
+        height:150px;
+    }
+
+    .blog h2{
+        font-size: 20px;
+        font-weight: 700;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .blog p{
+        margin-bottom: 10px;
+    }
+
+    .blog button{
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+    .d1-blog{
+        background-color: #cea471;
+        margin-bottom: 80px;
+        border: none;
+        border-radius: 20px;
+        padding: 30px;
+    }
+
+    .d1-blog img{
+        width: 200px;
+        height:150px;
+    }
+
+    .d1-blog h2{
+        font-size: 20px;
+        font-weight: 700;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .d1-blog p{
+        margin-bottom: 10px;
+    }
+
+    .d1-blog button{
+        font-size: 15px;
+        font-weight: 700;
+        padding: 15px;
+        background-color: #96754f;
+        border: none;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+
+
 }
 
 @media (max-width:431px)
@@ -668,18 +872,11 @@ body{
         background-color: #c0ac92;
     }
 
-    
-    .pag-inicial .pag-i{
-        
-    }
     .d2-pag-inicial{
         text-align: center;
         height: 160px;
     }
 
-    .pag-inicials2 p{
-        
-    }
     .pag-inicial .logo{
         width: 40%;
         padding: 5px;
@@ -813,12 +1010,15 @@ body{
         width: 50%;
     }
 
-    .t3{
-        margin-top: 20px;
+    .pag-inicials6{
+        padding: 30px;
     }
 
-    .t4{
-        margin-top: 20px;
+    .pag-inicials6 h2{
+        font-size: 25px;
+        font-weight: 600;
+        margin-right: 20px;
+        margin-bottom: 30px;
     }
 
     .pag-inicials7{
@@ -889,10 +1089,6 @@ body{
         background-color: #96754f;
         border: none;
         border-radius: 5px;
-    }
-
-    .d2-pag-inicials8{
-
     }
 
     .d1-pag-inicials8{
@@ -1085,6 +1281,11 @@ body{
         padding-right: 0;
     }
 
+    .pag-infos4 img{
+        margin-top: 40px;
+        margin-left: 90px;
+    }
+
     .d2-pag-info4-egito img{
         width: 300px;
         border: none;
@@ -1238,5 +1439,79 @@ body{
 
     .btn-astecas:hover{
         cursor: pointer;
+    }
+
+    .pag-fotoss2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+    .pag-fotoss2 img{
+        width: 170px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+        margin-bottom: 80px;
+    }
+
+    .pag-fotoss3 img{
+        width: 170px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+        margin-bottom: 80px;
+    }
+
+    .pag-fotoss4 img{
+        width: 170px;
+        height: 150px;
+        border: none;
+        border-radius: 20px;
+        margin-bottom: 80px;
+    }
+
+    .d1-pag-localizacaos2{
+        margin-left: 0;
+        margin-bottom: 50px;
+    }
+
+    .pag-localizacaos2 h1{
+        font-size: 60px;
+        font-weight: 800;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .pag-localizacaos2 h2{
+        font-size: 40px;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+    .pag-contato2{
+        padding-left: 10px;
+        padding-right: 5px;
+    }
+    .d1-pag-contato2{
+        margin-left: 0;
+    }
+
+    .pag-blog2{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .pag-blog3{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .blog{
+        margin-left: 0;
+    }
+
+    .d1-blog{
+        margin-left: 0;
     }
 }
